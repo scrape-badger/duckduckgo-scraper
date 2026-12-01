@@ -1,0 +1,261 @@
+{
+  "regions": [
+    {
+      "code": "wt-wt",
+      "name": "All Regions"
+    },
+    {
+      "code": "ar-es",
+      "name": "Argentina"
+    },
+    {
+      "code": "au-en",
+      "name": "Australia"
+    },
+    {
+      "code": "at-de",
+      "name": "Austria"
+    },
+    {
+      "code": "be-fr",
+      "name": "Belgium (fr)"
+    },
+    {
+      "code": "be-nl",
+      "name": "Belgium (nl)"
+    },
+    {
+      "code": "br-pt",
+      "name": "Brazil"
+    },
+    {
+      "code": "bg-bg",
+      "name": "Bulgaria"
+    },
+    {
+      "code": "ca-en",
+      "name": "Canada (en)"
+    },
+    {
+      "code": "ca-fr",
+      "name": "Canada (fr)"
+    },
+    {
+      "code": "ct-ca",
+      "name": "Catalonia"
+    },
+    {
+      "code": "cl-es",
+      "name": "Chile"
+    },
+    {
+      "code": "cn-zh",
+      "name": "China"
+    },
+    {
+      "code": "co-es",
+      "name": "Colombia"
+    },
+    {
+      "code": "hr-hr",
+      "name": "Croatia"
+    },
+    {
+      "code": "cz-cs",
+      "name": "Czech Republic"
+    },
+    {
+      "code": "dk-da",
+      "name": "Denmark"
+    },
+    {
+      "code": "ee-et",
+      "name": "Estonia"
+    },
+    {
+      "code": "fi-fi",
+      "name": "Finland"
+    },
+    {
+      "code": "fr-fr",
+      "name": "France"
+    },
+    {
+      "code": "de-de",
+      "name": "Germany"
+    },
+    {
+      "code": "gr-el",
+      "name": "Greece"
+    },
+    {
+      "code": "hk-tzh",
+      "name": "Hong Kong"
+    },
+    {
+      "code": "hu-hu",
+      "name": "Hungary"
+    },
+    {
+      "code": "is-is",
+      "name": "Iceland"
+    },
+    {
+      "code": "in-en",
+      "name": "India (en)"
+    },
+    {
+      "code": "id-en",
+      "name": "Indonesia (en)"
+    },
+    {
+      "code": "ie-en",
+      "name": "Ireland"
+    },
+    {
+      "code": "il-en",
+      "name": "Israel (en)"
+    },
+    {
+      "code": "it-it",
+      "name": "Italy"
+    },
+    {
+      "code": "jp-jp",
+      "name": "Japan"
+    },
+    {
+      "code": "kr-kr",
+      "name": "Korea"
+    },
+    {
+      "code": "lv-lv",
+      "name": "Latvia"
+    },
+    {
+      "code": "lt-lt",
+      "name": "Lithuania"
+    },
+    {
+      "code": "my-en",
+      "name": "Malaysia (en)"
+    },
+    {
+      "code": "mx-es",
+      "name": "Mexico"
+    },
+    {
+      "code": "nl-nl",
+      "name": "Netherlands"
+    },
+    {
+      "code": "nz-en",
+      "name": "New Zealand"
+    },
+    {
+      "code": "no-no",
+      "name": "Norway"
+    },
+    {
+      "code": "pk-en",
+      "name": "Pakistan (en)"
+    },
+    {
+      "code": "pe-es",
+      "name": "Peru"
+    },
+    {
+      "code": "ph-en",
+      "name": "Philippines (en)"
+    },
+    {
+      "code": "pl-pl",
+      "name": "Poland"
+    },
+    {
+      "code": "pt-pt",
+      "name": "Portugal"
+    },
+    {
+      "code": "ro-ro",
+      "name": "Romania"
+    },
+    {
+      "code": "ru-ru",
+      "name": "Russia"
+    },
+    {
+      "code": "xa-ar",
+      "name": "Saudi Arabia"
+    },
+    {
+      "code": "sg-en",
+      "name": "Singapore"
+    },
+    {
+      "code": "sk-sk",
+      "name": "Slovakia"
+    },
+    {
+      "code": "sl-sl",
+      "name": "Slovenia"
+    },
+    {
+      "code": "za-en",
+      "name": "South Africa"
+    },
+    {
+      "code": "es-ca",
+      "name": "Spain (ca)"
+    },
+    {
+      "code": "es-es",
+      "name": "Spain (es)"
+    },
+    {
+      "code": "se-sv",
+      "name": "Sweden"
+    },
+    {
+      "code": "ch-de",
+      "name": "Switzerland (de)"
+    },
+    {
+      "code": "ch-fr",
+      "name": "Switzerland (fr)"
+    },
+    {
+      "code": "tw-tzh",
+      "name": "Taiwan"
+    },
+    {
+      "code": "th-en",
+      "name": "Thailand (en)"
+    },
+    {
+      "code": "tr-tr",
+      "name": "Turkey"
+    },
+    {
+      "code": "us-en",
+      "name": "US (English)"
+    },
+    {
+      "code": "us-es",
+      "name": "US (Spanish)"
+    },
+    {
+      "code": "ua-uk",
+      "name": "Ukraine"
+    },
+    {
+      "code": "uk-en",
+      "name": "United Kingdom"
+    },
+    {
+      "code": "vn-en",
+      "name": "Vietnam (en)"
+    }
+  ],
+  "count": 64
+}
