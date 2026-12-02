@@ -166,7 +166,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (7 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (8 KB)
 
 ### Search DuckDuckGo Images
 
@@ -209,7 +209,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/images.mjs) · [cURL](examples/curl/images.sh) · [Output sample](output-samples/images.json) (50 KB)
+[Node.js](examples/nodejs/images.mjs) · [cURL](examples/curl/images.sh) · [Output sample](output-samples/images.json) (44 KB)
 
 ### Search DuckDuckGo News
 
@@ -247,7 +247,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/news.mjs) · [cURL](examples/curl/news.sh) · [Output sample](output-samples/news.json) (20 KB)
+[Node.js](examples/nodejs/news.mjs) · [cURL](examples/curl/news.sh) · [Output sample](output-samples/news.json) (21 KB)
 
 ### Search DuckDuckGo Videos
 
@@ -386,28 +386,28 @@ A real response from `GET /v1/duckduckgo/search`, trimmed to the first items of 
 {
   "query": "python programming language",
   "region": "us-en",
-  "result_count": 11,
+  "result_count": 12,
   "results": [
     {
-      "title": "The Best Way To Learn Python - Learn For Free With Codecademy",
-      "url": "https://duckduckgo.com/y.js?ad_domain=codecademy.com&ad_provider=bingv7aa&ad_type=txad&click_metadata=O84OjiWVGZr7ZXqnkZidmBBycBA02IFa-C28Id5a0MBugVpCfvPoA65dqMX_TbXkNFPhfBVceZBI_EaDrNH1raMlagyFrnF7S_LQ4soCTM6wr8f_zT3Mv7…",
-      "snippet": "Learn in-demand coding skills for free with Codecademy. Starting is easy. We'll help you write your first line of code in minutes.",
-      "display_url": "codecademy.com",
+      "title": "UC San Diego - Learn Python - Online Python Programming Course",
+      "url": "https://duckduckgo.com/y.js?ad_domain=ucsd.edu&ad_provider=bingv7aa&ad_type=txad&click_metadata=U-eOzvaciZfNFGDl1CwIjwy_eN3_FP4TRhpokM_Bpgfx2t7lgpbaEbdqo2pDkfS98CSks7g5b7zBfi5QVvQuvJD4VGXM6-uodFM2FUFKhhwGmQ7zsLzvdINnuUL8…",
+      "snippet": "UC San Diego teaches Python Programming Fundamentals. Apply Online Today. Expert led online studies in Python Programming at UC San Diego.",
+      "display_url": "ucsd.edu",
       "is_ad": true
     },
     {
-      "title": "Welcome to Python.org",
-      "url": "https://www.python.org/",
-      "snippet": "Python is a versatile and easy-to-learn language that lets you work quickly and integrate systems more effectively. Learn more about Python, download the latest version, access documentation, find jobs, events, success s…",
-      "display_url": "www.python.org",
-      "is_ad": false
+      "title": "Online Python Courses - Introduction To Python",
+      "url": "https://duckduckgo.com/y.js?ad_domain=codecademy.com&ad_provider=bingv7aa&ad_type=txad&click_metadata=lGPke_En36R2PDzMS8AJ1AGset0tpY9PpG9kd14hr_obgf8yLw3cr9R5-xIjzB-qHQ628vx8p2mZqeuX3_9dtPdqbLA7HLLqMtFHvz9VRDlpcnM6FjGOyB…",
+      "snippet": "Learn key takeaway skills of Python and earn a certificate of completion. Master your language with lessons, quizzes, and projects designed for real-life scenarios.",
+      "display_url": "codecademy.com",
+      "is_ad": true
     }
   ],
   "abstract": {
     "heading": "Python (programming language)",
     "text": "Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant indentation, an extensive standard library, and garbage collectio…",
     "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
-    "image": "https://i.duckduckgo.com/i/4d83768732377cf3.png",
+    "image": null,
     "source": "Wikipedia"
   },
   "has_next": true
@@ -533,6 +533,7 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 
 ## Related scrapers
 
+- [Brave Search API](https://github.com/scrape-badger/brave-search-api): Web results, rich blocks, images, videos, news and autocomplete
 - [Bing Search API](https://github.com/scrape-badger/bing-search-api): Web results, ads, images, videos, news and autocomplete
 - [Google SERP API](https://github.com/scrape-badger/google-serp-api): Organic results, ads, AI Overviews, People Also Ask and knowledge graph
 - [Yahoo Search API](https://github.com/scrape-badger/yahoo-search-api): Web results, ads, images, videos, news and autocomplete
